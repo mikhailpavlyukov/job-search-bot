@@ -1,0 +1,10 @@
+com\telegram\bot\model\Vacancy.class
+com\telegram\bot\service\DjinniScraper.class
+com\telegram\bot\service\WorkUaScraper.class
+com\telegram\bot\service\LinkedInScraper.class
+com\telegram\bot\scheduler\VacancyScheduler.class
+com\telegram\bot\service\DouScraper.class
+com\telegram\bot\config\BotConfig.class
+com\telegram\bot\service\TelegramBotService.class
+com\telegram\bot\JuniorJavaBotApplication.class
+com\telegram\bot\repository\VacancyRepository.class
